@@ -1,0 +1,14 @@
+{
+  "name": "srinivasa services pvt ltd",
+  "short_name": "Srinivasa Service",
+  "description": "Trained manpower for housekeeping, security, facility, events and non-IT staffing.",
+  "start_url": "index.php",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0a1020",
+  "theme_color": "#0a1020",
+  "icons": [
+    { "src": "assets/images/favicon.png?v=2", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
