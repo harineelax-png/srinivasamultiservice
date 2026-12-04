@@ -1,0 +1,5 @@
+name = "srinivasamultiservice"
+compatibility_date = "2026-12-04"
+
+[assets]
+directory = "./dist" # Replace 'dist' with your actual build output folder
