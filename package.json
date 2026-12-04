@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "@workersphp/php-wasm-jspi": "^0.1.0",
+    "@workersphp/runtime": "^0.1.0"
+  }
+}
